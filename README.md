@@ -21,13 +21,7 @@
 
 ---
 
-## 预览
 
-<p align="center">
-  <img src="./app.jpg" alt="永生应用预览" width="90%">
-</p>
-
----
 
 ## 核心亮点
 
@@ -180,20 +174,15 @@
 | 平台 | 架构 | 安装包 |
 |------|------|--------|
 | Windows | x64 | `.exe` |
-| macOS | Apple Silicon | `.dmg` |
-| Linux | x64 | `.AppImage` / `.tar.gz` |
 
 ---
 
-## 快速开始
-
-如果你只想直接使用成品版本，请前往 Releases 页面下载对应安装包。
 
 ### 从源码运行
 
 ```bash
-git clone https://github.com/hicccc77/WeFlow.git
-cd WeFlow-main/WeFlow-main
+git clone https://github.com/eminem-git/life-forever.git
+cd WeFlow-main/life-forever
 npm install
 npm run dev
 ```
