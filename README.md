@@ -174,6 +174,9 @@
 | 平台 | 架构 | 安装包 |
 |------|------|--------|
 | Windows | x64 | `.exe` |
+分享文件：yongsheng-4.3.0-windows-x64-setup.exe
+链接：https://pan.xunlei.com/s/VOtSPvQK_U8xpOhFBWeJgJrNA1#
+提取码：tu8u
 
 ---
 
